@@ -1,0 +1,402 @@
+[
+  {
+    "id": 0,
+    "nombre": "informe_privado_actualizado.docx",
+    "tamanio_mb": 6.02,
+    "tamanio_bytes": 6314801,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 13
+  },
+  {
+    "id": 1,
+    "nombre": "imagenes_latinoamerica_alta_resolucion.rar",
+    "tamanio_mb": 124.95,
+    "tamanio_bytes": 131015615,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 250
+  },
+  {
+    "id": 2,
+    "nombre": "wallpapers_compartido_vacaciones.7z",
+    "tamanio_mb": 356.64,
+    "tamanio_bytes": 373959937,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 714
+  },
+  {
+    "id": 3,
+    "nombre": "juego_proyecto_linux.msi",
+    "tamanio_mb": 6082.52,
+    "tamanio_bytes": 6377982990,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 12166
+  },
+  {
+    "id": 4,
+    "nombre": "entrevista_publico_latino.avi",
+    "tamanio_mb": 1412.72,
+    "tamanio_bytes": 1481342950,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 2826
+  },
+  {
+    "id": 5,
+    "nombre": "estudio_v1.txt",
+    "tamanio_mb": 30.58,
+    "tamanio_bytes": 32068154,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 62
+  },
+  {
+    "id": 6,
+    "nombre": "reporte_universidad.pdf",
+    "tamanio_mb": 19.55,
+    "tamanio_bytes": 20497757,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 40
+  },
+  {
+    "id": 7,
+    "nombre": "galeria_alta_resolucion.rar",
+    "tamanio_mb": 358.19,
+    "tamanio_bytes": 375594136,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 717
+  },
+  {
+    "id": 8,
+    "nombre": "articulo_actualizado.pdf",
+    "tamanio_mb": 43.46,
+    "tamanio_bytes": 45568700,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 87
+  },
+  {
+    "id": 9,
+    "nombre": "aplicacion_educativo_linux.iso",
+    "tamanio_mb": 1715.58,
+    "tamanio_bytes": 1798916952,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 3432
+  },
+  {
+    "id": 10,
+    "nombre": "cancion_unplugged.flac",
+    "tamanio_mb": 77.22,
+    "tamanio_bytes": 80970223,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 155
+  },
+  {
+    "id": 11,
+    "nombre": "herramienta_educativo_latest.msi",
+    "tamanio_mb": 6750.67,
+    "tamanio_bytes": 7078593445,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 13502
+  },
+  {
+    "id": 12,
+    "nombre": "articulo_latinoamerica_final.txt",
+    "tamanio_mb": 11.34,
+    "tamanio_bytes": 11888921,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 23
+  },
+  {
+    "id": 13,
+    "nombre": "pack_compartido_paisajes.7z",
+    "tamanio_mb": 240.25,
+    "tamanio_bytes": 251919219,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 481
+  },
+  {
+    "id": 14,
+    "nombre": "track_remasterizado.wav",
+    "tamanio_mb": 131.39,
+    "tamanio_bytes": 137770281,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 263
+  },
+  {
+    "id": 15,
+    "nombre": "archivos_fiesta.zip",
+    "tamanio_mb": 86.4,
+    "tamanio_bytes": 90596166,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 173
+  },
+  {
+    "id": 16,
+    "nombre": "programa_estudio_setup.exe",
+    "tamanio_mb": 6347.03,
+    "tamanio_bytes": 6655344321,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 12695
+  },
+  {
+    "id": 17,
+    "nombre": "editor_premium_installer.dmg",
+    "tamanio_mb": 4256.46,
+    "tamanio_bytes": 4463220798,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 8513
+  },
+  {
+    "id": 18,
+    "nombre": "fotos_boda.7z",
+    "tamanio_mb": 380.42,
+    "tamanio_bytes": 398900691,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 761
+  },
+  {
+    "id": 19,
+    "nombre": "cancion_proyecto_cover.ogg",
+    "tamanio_mb": 286.38,
+    "tamanio_bytes": 300286684,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 573
+  },
+  {
+    "id": 20,
+    "nombre": "single_live.mp3",
+    "tamanio_mb": 93.04,
+    "tamanio_bytes": 97560783,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 187
+  },
+  {
+    "id": 21,
+    "nombre": "wallpapers_estudio_paisajes.zip",
+    "tamanio_mb": 278.9,
+    "tamanio_bytes": 292449874,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 558
+  },
+  {
+    "id": 22,
+    "nombre": "fotos_latinoamerica_alta_resolucion.rar",
+    "tamanio_mb": 465.97,
+    "tamanio_bytes": 488602165,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 932
+  },
+  {
+    "id": 23,
+    "nombre": "compilacion_completo.flac",
+    "tamanio_mb": 284.35,
+    "tamanio_bytes": 298162676,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 569
+  },
+  {
+    "id": 24,
+    "nombre": "reporte_v1.pptx",
+    "tamanio_mb": 7.29,
+    "tamanio_bytes": 7645358,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 15
+  },
+  {
+    "id": 25,
+    "nombre": "antivirus_full.iso",
+    "tamanio_mb": 4872.42,
+    "tamanio_bytes": 5109104397,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 9745
+  },
+  {
+    "id": 26,
+    "nombre": "episodio_compartido_subtitulado.avi",
+    "tamanio_mb": 2634.52,
+    "tamanio_bytes": 2762499083,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 5270
+  },
+  {
+    "id": 27,
+    "nombre": "antivirus_latinoamerica_linux.exe",
+    "tamanio_mb": 2737.78,
+    "tamanio_bytes": 2870770630,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 5476
+  },
+  {
+    "id": 28,
+    "nombre": "capturas_latinoamerica_paisajes.7z",
+    "tamanio_mb": 359.76,
+    "tamanio_bytes": 377239533,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 720
+  },
+  {
+    "id": 29,
+    "nombre": "articulo_v1.pdf",
+    "tamanio_mb": 4.47,
+    "tamanio_bytes": 4689242,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 9
+  },
+  {
+    "id": 30,
+    "nombre": "tutorial_capitulo1.mkv",
+    "tamanio_mb": 2921.08,
+    "tamanio_bytes": 3062969146,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 5843
+  },
+  {
+    "id": 31,
+    "nombre": "wallpapers_proyecto.zip",
+    "tamanio_mb": 407.6,
+    "tamanio_bytes": 427398066,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 816
+  },
+  {
+    "id": 32,
+    "nombre": "pelicula_gratuito_HD.mov",
+    "tamanio_mb": 1921.4,
+    "tamanio_bytes": 2014729947,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 3843
+  },
+  {
+    "id": 33,
+    "nombre": "tesis_final.xlsx",
+    "tamanio_mb": 40.23,
+    "tamanio_bytes": 42183198,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 81
+  },
+  {
+    "id": 34,
+    "nombre": "articulo_revision.docx",
+    "tamanio_mb": 7.87,
+    "tamanio_bytes": 8251173,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 16
+  },
+  {
+    "id": 35,
+    "nombre": "tutorial_capitulo1.mkv",
+    "tamanio_mb": 394.0,
+    "tamanio_bytes": 413140060,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 789
+  },
+  {
+    "id": 36,
+    "nombre": "imagenes_vacaciones.7z",
+    "tamanio_mb": 421.29,
+    "tamanio_bytes": 441757981,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 843
+  },
+  {
+    "id": 37,
+    "nombre": "articulo_personal_completo.xlsx",
+    "tamanio_mb": 43.37,
+    "tamanio_bytes": 45474506,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 87
+  },
+  {
+    "id": 38,
+    "nombre": "resumen_oficial.pdf",
+    "tamanio_mb": 13.99,
+    "tamanio_bytes": 14674768,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 28
+  },
+  {
+    "id": 39,
+    "nombre": "aplicacion_mac.msi",
+    "tamanio_mb": 3919.04,
+    "tamanio_bytes": 4109408899,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 7839
+  },
+  {
+    "id": 40,
+    "nombre": "tutorial_subtitulado.mp4",
+    "tamanio_mb": 2214.56,
+    "tamanio_bytes": 2322135814,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 4430
+  },
+  {
+    "id": 41,
+    "nombre": "album_completo.ogg",
+    "tamanio_mb": 256.55,
+    "tamanio_bytes": 269014655,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 514
+  },
+  {
+    "id": 42,
+    "nombre": "video_temporada1.mp4",
+    "tamanio_mb": 367.23,
+    "tamanio_bytes": 385071917,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 735
+  },
+  {
+    "id": 43,
+    "nombre": "articulo_oficial.pdf",
+    "tamanio_mb": 28.91,
+    "tamanio_bytes": 30318626,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 58
+  },
+  {
+    "id": 44,
+    "nombre": "wallpapers_compartido_vacaciones.7z",
+    "tamanio_mb": 300.16,
+    "tamanio_bytes": 314743402,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 601
+  },
+  {
+    "id": 45,
+    "nombre": "pack_naturaleza.zip",
+    "tamanio_mb": 170.81,
+    "tamanio_bytes": 179105435,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 342
+  },
+  {
+    "id": 46,
+    "nombre": "playlist_publico_live.wav",
+    "tamanio_mb": 281.04,
+    "tamanio_bytes": 294693492,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 563
+  },
+  {
+    "id": 47,
+    "nombre": "reporte_empresa.pptx",
+    "tamanio_mb": 4.59,
+    "tamanio_bytes": 4812728,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 10
+  },
+  {
+    "id": 48,
+    "nombre": "episodio_español.mkv",
+    "tamanio_mb": 3535.37,
+    "tamanio_bytes": 3707104423,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 7071
+  },
+  {
+    "id": 49,
+    "nombre": "conferencia_original_español.mkv",
+    "tamanio_mb": 2843.81,
+    "tamanio_bytes": 2981946413,
+    "tamanio_chunk_kb": 512,
+    "num_chunks": 5688
+  }
+]
